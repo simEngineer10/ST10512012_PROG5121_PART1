@@ -1,2 +1,21 @@
-# ST10512012_PROG5121_PART1
-Part 1 Repository
+# Chat Application - Part 1
+
+## Student Information
+- Name: Simayaleza 
+- Student Number: ST10512012
+- Module: PROG5121
+
+---
+
+## Project Information
+Chat App where people can speak to each other and part 1 is the user login and registration Section
+
+## Features
+### Regstering user
+User register to the system
+
+### Login User
+User can login again if they registered already 
+
+### Validation 
+Validates details about the user that have been entered.
