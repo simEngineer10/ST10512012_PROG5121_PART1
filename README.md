@@ -9,7 +9,7 @@
 ---
 
 ## Project Information
-Chat App where people can speak to each other and part 1 is the user login and registration Section
+Chat App where people can speak to each other and part 1 is the user login and registration Section, 
 
 ## Features
 ### Regstering user
@@ -20,3 +20,6 @@ User can login again if they registered already
 
 ### Validation 
 Validates details about the user that have been entered.
+
+## User input
+Allows User to enter details 
