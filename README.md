@@ -4,6 +4,7 @@
 - Name: Simayaleza 
 - Student Number: ST10512012
 - Module: PROG5121
+- Course: Diploma Of IT in Software development
 
 ---
 
