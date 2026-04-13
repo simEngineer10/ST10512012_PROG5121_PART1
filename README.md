@@ -1,7 +1,7 @@
 # Chat Application - Part 1
 
 ## Student Information
-- Name: Simayaleza 
+- Name: Simayaleza Nopulula
 - Student Number: ST10512012
 - Module: PROG5121
 - Course: Diploma Of IT in Software development
@@ -21,5 +21,3 @@ User can login again if they registered already
 ### Validation 
 Validates details about the user that have been entered.
 
-## User input
-Allows User to enter details 
